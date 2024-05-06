@@ -109,6 +109,7 @@ Abra o Kibana acessando a URL correspondente, geralmente `http://localhost:5601`
 
 #### Passo 3: Navegar até a Seção de Importação de Arquivos
 No Kibana, encontre a opção "File", que pode ser localizada na página inicial ou no menu lateral, sob "Analytics" > "Machine Learning" > ". Dentro desta seção "Data Visualizer" > "File" > "Visualize data from a file" , escolha a opção "Upload file" (Carregar arquivo).
+
 ![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/1e774096-c0d6-4211-9aae-49a09ab0d26a)
 
 ![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/1739a650-845a-420f-a28e-068885495324)
@@ -122,16 +123,26 @@ No Kibana, encontre a opção "File", que pode ser localizada na página inicial
 3. Selecione o arquivo CSV para ser carregado.
 
 #### Passo 5: Configurar o Índice
-Após carregar o arquivo, o Kibana exibirá uma pré-visualização dos dados. Neste ponto, você pode:
-- Definir o nome do índice onde os dados serão armazenados.
-- Configurar as propriedades do campo, como tipo de dado e se o campo deve ser indexado como uma faceta de busca.
+Após carregar o arquivo, o Kibana exibirá uma pré-visualização dos dados apresentando algumas visões estáticas de de distribuição dos dados. Neste ponto, você pode:
+- Mudar o layout dos campos e renomea-los   
+- Ajustar delimitadores/separadores de campos
+- Visualizar estatística dos campos e sua distribuição 
+
+![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/207ac743-cb61-4949-bf64-2e6e57d25ba8)
 
 #### Passo 6: Importar os Dados
-Com as configurações revisadas e ajustadas conforme necessário, clique em "Import" (Importar) para iniciar o processo de ingestão dos dados no Elasticsearch. O Kibana processará o arquivo e carregará os dados no índice especificado.
+Com as configurações revisadas e ajustadas conforme necessário, clique em "Import" (Importar) para iniciar o processo de ingestão dos dados no Elasticsearch. O Kibana processará o arquivo e carregará os dados no índice especificado. Neste ponto, você pode:
+- Definir o nome do índice onde os dados serão armazenados.
+- Configurar as propriedades do campo, como tipo de dado e se o campo deve ser indexado como uma faceta de busca. 
+
+Vamos colocar o nome do índice como: "brazil-car-price" e clicar em importar 
+
+![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/4fd03c9c-fc12-46d6-9b62-fd627acca9fd)
 
 #### Passo 7: Explorar os Dados
 Após a importação ser concluída, você pode começar a explorar os dados usando as ferramentas de visualização do Kibana. Navegue até "Discover" para visualizar e fazer buscas nos dados importados, ou use "Dashboard" para criar visualizações interativas e dashboards.
 
 Este passo a passo oferece uma maneira simples e eficiente de começar a analisar conjuntos de dados sem a necessidade de complexas configurações de ingestão de dados, permitindo aos usuários focar mais na análise e menos na preparação dos dados.
 
+![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/6b775d5f-4033-405b-b88d-0b3f06b59209)
 
