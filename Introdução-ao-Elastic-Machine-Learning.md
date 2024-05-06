@@ -2,7 +2,6 @@
 
 ![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/9f3888ec-ffb3-4971-bf75-e0a9ecc5e166)
 
-
 Machine Learning (ML), ou Aprendizado de Máquina, é um campo da Inteligência Artificial que se concentra no desenvolvimento de algoritmos capazes de aprender e fazer previsões ou decisões baseadas em dados, sem ser explicitamente programados para isso. Utilizando grandes volumes de dados e algoritmos sofisticados, o ML pode identificar padrões complexos e realizar tarefas que normalmente exigiriam intervenção humana.
 
 #### Casos de Uso e Aplicabilidade
@@ -44,8 +43,6 @@ O Elastic Machine Learning oferece várias funcionalidades projetadas para facil
 3. **Análise de Causa Raiz**: Facilita a identificação de causas subjacentes de problemas nos dados, economizando tempo em diagnósticos complexos.
 4. **Agrupamento de Dados**: Automaticamente organiza os dados em clusters para descobrir padrões e agrupamentos naturais, sem necessidade de supervisão.
 
-![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/e94ddf95-9c0f-4bb2-97cd-e0b00d7584c7)
-
 
 #### Correlação com Tipos de Aprendizado em Machine Learning
 
@@ -56,4 +53,27 @@ O Elastic Machine Learning incorpora principalmente dois tipos de aprendizado de
 2. **Aprendizado Supervisionado**: Embora menos enfatizado, o aprendizado supervisionado pode ser aplicado no Elastic ML através de plugins e integrações que permitem a modelagem preditiva, como prever séries temporais com base em dados históricos.
 
 O Elastic Machine Learning se integra de forma robusta ao ecossistema Elasticsearch, proporcionando uma solução poderosa para análise de dados em grande escala. Essa integração permite que as organizações não apenas reajam a eventos em tempo real, mas também prevejam futuras tendências e otimizem suas operações baseadas em insights preditivos e análises profundas.
+
+### Funcionalidades do Elastic Machine Learning
+
+![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/f325cfbd-ddd8-4b4a-b041-77727b9b3e9d)
+
+
+O Elastic Machine Learning, parte do Elastic Stack, oferece uma ampla gama de funcionalidades que permitem às organizações analisar grandes volumes de dados e identificar padrões e anomalias de forma eficiente. Aqui estão algumas das principais funcionalidades detalhadas:
+
+#### Detecção de Anomalias
+Esta funcionalidade permite que o sistema monitore dados de séries temporais para identificar eventos incomuns que desviam dos padrões normais. O modelo utilizado evolui continuamente e pode ser aplicado para prever comportamentos futuros. Essa capacidade é crucial para setores como finanças e segurança, onde detectar atividades atípicas rapidamente pode prevenir fraudes e ataques【13†source】.
+
+#### Detecção de Outliers
+Diferente da detecção de anomalias, a detecção de outliers não depende de dados de séries temporais e é utilizada para identificar pontos de dados que são consideravelmente diferentes dos demais. Este método é aplicado para limpar ou preparar dados para análises futuras, garantindo que as anomalias não afetem os resultados gerais【13†source】.
+
+#### Aprendizado Supervisionado
+O Elastic ML também suporta aprendizado supervisionado, especificamente através de técnicas de regressão e classificação. Essas técnicas permitem que o modelo faça previsões contínuas ou categorize dados baseados em entradas históricas. Por exemplo, pode-se prever o tempo de resposta de um serviço web ou classificar requisições DNS como maliciosas ou benignas【13†source】.
+
+#### Análise de Dados de Linguagem Natural
+Esta funcionalidade expande as capacidades do Elastic ML para entender e processar dados de texto natural. Isso inclui operações de processamento de linguagem natural (NLP) que permitem aos usuários analisar textos e extrair insights significativos, como sentimentos ou tópicos predominantes【13†source】.
+
+#### APIs e Documentação para Desenvolvedores
+O Elastic Machine Learning é apoiado por uma rica documentação e APIs que permitem aos desenvolvedores integrar e expandir suas funcionalidades de ML dentro do Elastic Stack. Isso inclui APIs para detecção de anomalias, análise de quadros de dados e modelos treinados, que facilitam a automação e personalização de tarefas de ML【12†source】.
+
 
