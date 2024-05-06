@@ -89,3 +89,49 @@ Este exemplo cria uma distribuição de idade dos documentos, agrupando as idade
 Esses exemplos demonstram como o Query DSL pode ser usado para realizar consultas básicas e análises estatísticas. A flexibilidade do Query DSL permite aos usuários ajustar precisamente as consultas para atender às necessidades específicas de análise e relatório.
 
 Para explorar mais sobre o Query DSL e suas capacidades, consulte a [documentação oficial do Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl.html).
+
+
+### Importando Dados de Exemplo no Kibana
+
+Kibana oferece uma ferramenta intuitiva para importar dados diretamente através de arquivos, facilitando a visualização e análise de dados sem complexas configurações de ingestão. Vamos detalhar como importar um conjunto de dados de exemplo, especificamente dados sobre preços de carros no Brasil, disponíveis em um arquivo ZIP hospedado no GitHub.
+
+#### Pré-requisitos
+- Uma instalação funcional do Kibana e do Elasticsearch.
+- Acesso à internet para baixar o arquivo de dados.
+
+#### Passo 1: Baixar o Conjunto de Dados
+Primeiramente, baixe o arquivo ZIP contendo os dados de exemplo do seguinte link: 
+[brazil_car_price.zip](https://github.com/tornis/elastic-machine-learning/raw/main/brazil_car_price.zip). 
+Este arquivo contém dados que serão usados para importação no Kibana.
+
+#### Passo 2: Acessar o Kibana
+Abra o Kibana acessando a URL correspondente, geralmente `http://localhost:5601`, e navegue até a página inicial.
+
+#### Passo 3: Navegar até a Seção de Importação de Arquivos
+No Kibana, encontre a opção "File", que pode ser localizada na página inicial ou no menu lateral, sob "Analytics" > "Machine Learning" > ". Dentro desta seção "Data Visualizer" > "File" > "Visualize data from a file" , escolha a opção "Upload file" (Carregar arquivo).
+![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/1e774096-c0d6-4211-9aae-49a09ab0d26a)
+
+![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/1739a650-845a-420f-a28e-068885495324)
+
+![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/44dc46d4-4701-4ff0-880a-a8cf9c823bdd)
+
+
+#### Passo 4: Carregar o Arquivo de Dados
+1. Descompacte o arquivo `brazil_car_price.zip` para extrair o arquivo CSV contido dentro dele.
+2. No Kibana, na tela de "Upload file", clique em "Select a file" (Selecionar um arquivo) e navegue até o local onde o arquivo CSV foi descompactado.
+3. Selecione o arquivo CSV para ser carregado.
+
+#### Passo 5: Configurar o Índice
+Após carregar o arquivo, o Kibana exibirá uma pré-visualização dos dados. Neste ponto, você pode:
+- Definir o nome do índice onde os dados serão armazenados.
+- Configurar as propriedades do campo, como tipo de dado e se o campo deve ser indexado como uma faceta de busca.
+
+#### Passo 6: Importar os Dados
+Com as configurações revisadas e ajustadas conforme necessário, clique em "Import" (Importar) para iniciar o processo de ingestão dos dados no Elasticsearch. O Kibana processará o arquivo e carregará os dados no índice especificado.
+
+#### Passo 7: Explorar os Dados
+Após a importação ser concluída, você pode começar a explorar os dados usando as ferramentas de visualização do Kibana. Navegue até "Discover" para visualizar e fazer buscas nos dados importados, ou use "Dashboard" para criar visualizações interativas e dashboards.
+
+Este passo a passo oferece uma maneira simples e eficiente de começar a analisar conjuntos de dados sem a necessidade de complexas configurações de ingestão de dados, permitindo aos usuários focar mais na análise e menos na preparação dos dados.
+
+
