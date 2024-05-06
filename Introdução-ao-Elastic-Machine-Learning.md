@@ -42,7 +42,7 @@ O Elastic Machine Learning oferece várias funcionalidades projetadas para facil
 3. **Análise de Causa Raiz**: Facilita a identificação de causas subjacentes de problemas nos dados, economizando tempo em diagnósticos complexos.
 4. **Agrupamento de Dados**: Automaticamente organiza os dados em clusters para descobrir padrões e agrupamentos naturais, sem necessidade de supervisão.
 
-![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/8883f70c-3fa5-48c6-8f40-d0587dbf2186)
+![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/27cd80c8-ac26-42a5-bbfc-b49df071340d)
 
 
 #### Correlação com Tipos de Aprendizado em Machine Learning
