@@ -1,5 +1,8 @@
 ### Machine Learning - Fundamentos
 
+![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/9f3888ec-ffb3-4971-bf75-e0a9ecc5e166)
+
+
 Machine Learning (ML), ou Aprendizado de Máquina, é um campo da Inteligência Artificial que se concentra no desenvolvimento de algoritmos capazes de aprender e fazer previsões ou decisões baseadas em dados, sem ser explicitamente programados para isso. Utilizando grandes volumes de dados e algoritmos sofisticados, o ML pode identificar padrões complexos e realizar tarefas que normalmente exigiriam intervenção humana.
 
 #### Casos de Uso e Aplicabilidade
