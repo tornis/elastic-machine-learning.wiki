@@ -17,6 +17,33 @@ Instale o Elasticsearch utilizando o `dpkg`:
 ```bash
 sudo dpkg -i elasticsearch-8.x.x-amd64.deb
 ```
+Após instalar o Elasticsearch a seguinte tela será exibida: 
+
+``` 
+--------------------------- Security autoconfiguration information ------------------------------
+
+Authentication and authorization are enabled.
+TLS for the transport and HTTP layers is enabled and configured.
+
+The generated password for the elastic built-in superuser is : gCfDCXNo=gAQF12Nto2I
+
+If this node should join an existing cluster, you can reconfigure this with
+'/usr/share/elasticsearch/bin/elasticsearch-reconfigure-node --enrollment-token <token-here>'
+after creating an enrollment token on your existing cluster.
+
+You can complete the following actions at any time:
+
+Reset the password of the elastic built-in superuser with
+'/usr/share/elasticsearch/bin/elasticsearch-reset-password -u elastic'.
+
+Generate an enrollment token for Kibana instances with
+ '/usr/share/elasticsearch/bin/elasticsearch-create-enrollment-token -s kibana'.
+
+Generate an enrollment token for Elasticsearch nodes with
+'/usr/share/elasticsearch/bin/elasticsearch-create-enrollment-token -s node'.
+```
+Anote a senha do usuário Elastic que é exibida. Caso deseje troca-la basta seguir os passo acima.
+
 
 #### Passo 3: Configurar o Elasticsearch para Modo Single Node
 Edite o arquivo de configuração `elasticsearch.yml` localizado em `/etc/elasticsearch/`:
