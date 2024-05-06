@@ -58,22 +58,21 @@ O Elastic Machine Learning se integra de forma robusta ao ecossistema Elasticsea
 
 ![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/f325cfbd-ddd8-4b4a-b041-77727b9b3e9d)
 
-
 O Elastic Machine Learning, parte do Elastic Stack, oferece uma ampla gama de funcionalidades que permitem às organizações analisar grandes volumes de dados e identificar padrões e anomalias de forma eficiente. Aqui estão algumas das principais funcionalidades detalhadas:
 
 #### Detecção de Anomalias
-Esta funcionalidade permite que o sistema monitore dados de séries temporais para identificar eventos incomuns que desviam dos padrões normais. O modelo utilizado evolui continuamente e pode ser aplicado para prever comportamentos futuros. Essa capacidade é crucial para setores como finanças e segurança, onde detectar atividades atípicas rapidamente pode prevenir fraudes e ataques【13†source】.
+Esta funcionalidade permite que o sistema monitore dados de séries temporais para identificar eventos incomuns que desviam dos padrões normais. O modelo utilizado evolui continuamente e pode ser aplicado para prever comportamentos futuros. Essa capacidade é crucial para setores como finanças e segurança, onde detectar atividades atípicas rapidamente pode prevenir fraudes e ataques
 
 #### Detecção de Outliers
-Diferente da detecção de anomalias, a detecção de outliers não depende de dados de séries temporais e é utilizada para identificar pontos de dados que são consideravelmente diferentes dos demais. Este método é aplicado para limpar ou preparar dados para análises futuras, garantindo que as anomalias não afetem os resultados gerais【13†source】.
+Diferente da detecção de anomalias, a detecção de outliers não depende de dados de séries temporais e é utilizada para identificar pontos de dados que são consideravelmente diferentes dos demais. Este método é aplicado para limpar ou preparar dados para análises futuras, garantindo que as anomalias não afetem os resultados gerais.
 
 #### Aprendizado Supervisionado
-O Elastic ML também suporta aprendizado supervisionado, especificamente através de técnicas de regressão e classificação. Essas técnicas permitem que o modelo faça previsões contínuas ou categorize dados baseados em entradas históricas. Por exemplo, pode-se prever o tempo de resposta de um serviço web ou classificar requisições DNS como maliciosas ou benignas【13†source】.
+O Elastic ML também suporta aprendizado supervisionado, especificamente através de técnicas de regressão e classificação. Essas técnicas permitem que o modelo faça previsões contínuas ou categorize dados baseados em entradas históricas. Por exemplo, pode-se prever o tempo de resposta de um serviço web ou classificar requisições DNS como maliciosas ou benignas.
 
 #### Análise de Dados de Linguagem Natural
-Esta funcionalidade expande as capacidades do Elastic ML para entender e processar dados de texto natural. Isso inclui operações de processamento de linguagem natural (NLP) que permitem aos usuários analisar textos e extrair insights significativos, como sentimentos ou tópicos predominantes【13†source】.
+Esta funcionalidade expande as capacidades do Elastic ML para entender e processar dados de texto natural. Isso inclui operações de processamento de linguagem natural (NLP) que permitem aos usuários analisar textos e extrair insights significativos, como sentimentos ou tópicos predominantes.
 
 #### APIs e Documentação para Desenvolvedores
-O Elastic Machine Learning é apoiado por uma rica documentação e APIs que permitem aos desenvolvedores integrar e expandir suas funcionalidades de ML dentro do Elastic Stack. Isso inclui APIs para detecção de anomalias, análise de quadros de dados e modelos treinados, que facilitam a automação e personalização de tarefas de ML【12†source】.
+O Elastic Machine Learning é apoiado por uma rica documentação e APIs que permitem aos desenvolvedores integrar e expandir suas funcionalidades de ML dentro do Elastic Stack. Isso inclui APIs para detecção de anomalias, análise de quadros de dados e modelos treinados, que facilitam a automação e personalização de tarefas de ML.
 
 
