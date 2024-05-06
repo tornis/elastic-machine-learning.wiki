@@ -112,18 +112,41 @@ Adicione ou modifique as seguintes linhas para especificar o endereço do seu se
 ```yaml
 server.port: 5601
 server.host: "0.0.0.0"
-elasticsearch.hosts: ["https://localhost:9200"]
 ```
 Aqui, `server.port` e `server.host` definem em que porta e endereço o Kibana vai rodar (ajuste conforme necessário), e `elasticsearch.hosts` deve apontar para a URL do seu servidor Elasticsearch.
 
-#### Passo 4: Habilitar e Iniciar o Serviço do Kibana
+#### Passo 4: Gerar um token para configuração do Kibana com Elasticsearch
+
+``` 
+/usr/share/elasticsearch/bin/elasticsearch-create-enrollment-token -s kibana 
+``` 
+
+Copie o Token por iremos utiliza-lo para finalizar nossa instalação. 
+
+#### Passo 5: Habilitar e Iniciar o Serviço do Kibana
 Para que o Kibana inicie automaticamente na inicialização do sistema, habilite e inicie o serviço:
 ```bash
 sudo systemctl enable kibana.service
 sudo systemctl start kibana.service
 ```
 
-#### Passo 5: Verificar a Instalação
+#### Passo 6: Verificar a Instalação e adicionar o Token 
 Para verificar se o Kibana está operacional, abra um navegador e acesse `http://localhost:5601`. Substitua "localhost" pelo endereço IP da máquina se você estiver acessando de um computador diferente.
 
-Este guia passo a passo cobre a instalação e configuração básica do Kibana para funcionar juntamente com o Elasticsearch. Para configurações mais avançadas e informações detalhadas, consulte a [documentação oficial do Kibana](https://www.elastic.co/guide/en/kibana/current/deb.html).
+Adicione o token conforme figura abaixo: 
+
+![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/a586d60e-0d44-4e60-b1a3-4730fa453b3d)
+
+Caso o Kibana solicite um código de verificação execute o seguinte comando para obtê-lo 
+
+``` 
+/usr/share/kibana/bin/kibana-verification-code
+Your verification code is:  221 602
+``` 
+
+#### Passo 7: Acessando o Kibana 
+
+Agora vamos logar com usuário "elastic" e a senha gerada durante o processo de instalação do pacote:
+
+![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/d73eb155-0d52-4f19-9586-925d6085144f)
+ 
