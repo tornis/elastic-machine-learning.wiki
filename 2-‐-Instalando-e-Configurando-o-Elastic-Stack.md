@@ -54,8 +54,6 @@ Inclua ou atualize as seguintes configurações para operar em modo single node:
 ```yaml
 cluster.name: cluster-ml
 node.name: "node-ml"
-network.host: 0.0.0.0
-discovery.type: single-node
 ```
 
 #### Passo 4: Configurar a Heap do Elasticsearch
@@ -81,7 +79,7 @@ sudo systemctl enable elasticsearch.service
 #### Passo 6: Verificar a Instalação
 Para verificar se o Elasticsearch está operando corretamente:
 ```bash
-curl -X GET "localhost:9200/"
+curl -X GET -u elastic "https://localhost:9200/"
 ```
 Você deve ver uma resposta do servidor indicando que o Elasticsearch está ativo e operando corretamente.
 
@@ -128,14 +126,5 @@ sudo systemctl start kibana.service
 
 #### Passo 5: Verificar a Instalação
 Para verificar se o Kibana está operacional, abra um navegador e acesse `http://localhost:5601`. Substitua "localhost" pelo endereço IP da máquina se você estiver acessando de um computador diferente.
-
-#### Passo 6: Segurança (Opcional)
-Considere configurar recursos de segurança adicionais, como autenticação e criptografia SSL/TLS, para proteger o acesso ao Kibana. Essas configurações podem ser adicionadas ao `kibana.yml`:
-```yaml
-server.ssl.enabled: true
-server.ssl.certificate: /path/to/your/cert.pem
-server.ssl.key: /path/to/your/cert.key
-```
-Esse passo é opcional, mas altamente recomendado para ambientes de produção.
 
 Este guia passo a passo cobre a instalação e configuração básica do Kibana para funcionar juntamente com o Elasticsearch. Para configurações mais avançadas e informações detalhadas, consulte a [documentação oficial do Kibana](https://www.elastic.co/guide/en/kibana/current/deb.html).
