@@ -150,3 +150,4 @@ Agora vamos logar com usuário "elastic" e a senha gerada durante o processo de 
 
 ![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/d73eb155-0d52-4f19-9586-925d6085144f)
  
+Pronto, instalação finalizada! Lembrando que essa instalação e com foco em estudos e não adequada para produção. 
