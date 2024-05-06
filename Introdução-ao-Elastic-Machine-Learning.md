@@ -17,6 +17,8 @@ Os casos de uso de Machine Learning são vastos e impactam diversos setores da e
 
 #### Tipos de Aprendizado em Machine Learning
 
+![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/ff0f9d35-efd2-484b-a94d-28636df1364e)
+
 Machine Learning pode ser classificado em três tipos principais de aprendizado:
 
 1. **Aprendizado Supervisionado**: Este é o tipo mais comum, onde o modelo é treinado em um conjunto de dados que já contém as respostas corretas (anotadas). O objetivo é que o modelo aprenda a prever as respostas para novos dados. Exemplos incluem regressão linear e redes neurais.
@@ -24,6 +26,8 @@ Machine Learning pode ser classificado em três tipos principais de aprendizado:
 2. **Aprendizado Não Supervisionado**: Aqui, o modelo trabalha em dados que não têm etiquetas anotadas. O objetivo é explorar a estrutura dos dados para extrair padrões e insights. Métodos populares incluem agrupamento (clustering) e redução de dimensionalidade.
 
 3. **Aprendizado por Reforço**: Neste tipo, o modelo aprende a tomar decisões sequenciais. Ele recebe recompensas por ações corretas e penalidades por ações erradas, aprendendo através de tentativa e erro. É utilizado, por exemplo, em robótica e jogos.
+
+![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/c27efddd-74c9-4a4f-99ed-5c83e98bac9c)
 
 ### Elasticsearch e Machine Learning
 
@@ -37,6 +41,9 @@ O Elastic Machine Learning oferece várias funcionalidades projetadas para facil
 2. **Previsão de Série Temporal**: Permite prever futuras ocorrências e tendências baseadas em dados históricos, útil para planejamento de capacidade e monitoramento de recursos.
 3. **Análise de Causa Raiz**: Facilita a identificação de causas subjacentes de problemas nos dados, economizando tempo em diagnósticos complexos.
 4. **Agrupamento de Dados**: Automaticamente organiza os dados em clusters para descobrir padrões e agrupamentos naturais, sem necessidade de supervisão.
+
+![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/8883f70c-3fa5-48c6-8f40-d0587dbf2186)
+
 
 #### Correlação com Tipos de Aprendizado em Machine Learning
 
