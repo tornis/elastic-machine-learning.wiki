@@ -53,7 +53,6 @@ sudo nano /etc/elasticsearch/elasticsearch.yml
 Inclua ou atualize as seguintes configurações para operar em modo single node:
 ```yaml
 cluster.name: cluster-ml
-node.name: "node-ml"
 ```
 
 #### Passo 4: Configurar a Heap do Elasticsearch
