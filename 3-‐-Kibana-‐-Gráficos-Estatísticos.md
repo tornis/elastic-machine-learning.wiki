@@ -1,1 +1,0 @@
-### Gráficos estatísticos no Kibana
