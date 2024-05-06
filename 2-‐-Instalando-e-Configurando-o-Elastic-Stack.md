@@ -57,3 +57,58 @@ Para verificar se o Elasticsearch está operando corretamente:
 curl -X GET "localhost:9200/"
 ```
 Você deve ver uma resposta do servidor indicando que o Elasticsearch está ativo e operando corretamente.
+
+
+### Instalando e Configurando o Kibana
+
+Kibana é uma plataforma de visualização de dados para Elasticsearch, oferecendo uma interface gráfica para analisar e visualizar seus dados indexados no Elasticsearch. Este guia detalha a instalação do Kibana em sistemas que utilizam pacotes `.deb` (como Debian ou Ubuntu) e sua integração com o Elasticsearch.
+
+#### Pré-requisitos
+- Um nó de Elasticsearch já instalado e funcionando.
+- Sistema operacional baseado em Debian ou Ubuntu.
+
+#### Passo 1: Baixar o Pacote DEB do Kibana
+Primeiro, baixe o pacote `.deb` do Kibana do site oficial. Substitua `8.x.x` pela versão mais recente:
+```bash
+wget https://artifacts.elastic.co/downloads/kibana/kibana-8.x.x-amd64.deb
+```
+
+#### Passo 2: Instalar o Pacote DEB
+Depois de baixar o pacote, instale o Kibana usando o `dpkg`:
+```bash
+sudo dpkg -i kibana-8.x.x-amd64.deb
+```
+
+#### Passo 3: Configurar Kibana
+Configure o Kibana para se conectar ao seu nó Elasticsearch. Edite o arquivo de configuração `kibana.yml` encontrado em `/etc/kibana/`:
+```bash
+sudo nano /etc/kibana/kibana.yml
+```
+Adicione ou modifique as seguintes linhas para especificar o endereço do seu servidor Elasticsearch:
+```yaml
+server.port: 5601
+server.host: "0.0.0.0"
+elasticsearch.hosts: ["https://localhost:9200"]
+```
+Aqui, `server.port` e `server.host` definem em que porta e endereço o Kibana vai rodar (ajuste conforme necessário), e `elasticsearch.hosts` deve apontar para a URL do seu servidor Elasticsearch.
+
+#### Passo 4: Habilitar e Iniciar o Serviço do Kibana
+Para que o Kibana inicie automaticamente na inicialização do sistema, habilite e inicie o serviço:
+```bash
+sudo systemctl enable kibana.service
+sudo systemctl start kibana.service
+```
+
+#### Passo 5: Verificar a Instalação
+Para verificar se o Kibana está operacional, abra um navegador e acesse `http://localhost:5601`. Substitua "localhost" pelo endereço IP da máquina se você estiver acessando de um computador diferente.
+
+#### Passo 6: Segurança (Opcional)
+Considere configurar recursos de segurança adicionais, como autenticação e criptografia SSL/TLS, para proteger o acesso ao Kibana. Essas configurações podem ser adicionadas ao `kibana.yml`:
+```yaml
+server.ssl.enabled: true
+server.ssl.certificate: /path/to/your/cert.pem
+server.ssl.key: /path/to/your/cert.key
+```
+Esse passo é opcional, mas altamente recomendado para ambientes de produção.
+
+Este guia passo a passo cobre a instalação e configuração básica do Kibana para funcionar juntamente com o Elasticsearch. Para configurações mais avançadas e informações detalhadas, consulte a [documentação oficial do Kibana](https://www.elastic.co/guide/en/kibana/current/deb.html).
