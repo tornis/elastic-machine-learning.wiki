@@ -17,8 +17,6 @@ Os casos de uso de Machine Learning são vastos e impactam diversos setores da e
 
 #### Tipos de Aprendizado em Machine Learning
 
-![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/ff0f9d35-efd2-484b-a94d-28636df1364e)
-
 Machine Learning pode ser classificado em três tipos principais de aprendizado:
 
 1. **Aprendizado Supervisionado**: Este é o tipo mais comum, onde o modelo é treinado em um conjunto de dados que já contém as respostas corretas (anotadas). O objetivo é que o modelo aprenda a prever as respostas para novos dados. Exemplos incluem regressão linear e redes neurais.
@@ -31,9 +29,13 @@ Machine Learning pode ser classificado em três tipos principais de aprendizado:
 
 ### Elasticsearch e Machine Learning
 
+
 Elasticsearch é uma plataforma de busca e análise distribuída altamente escalável, que permite a realização de pesquisas em tempo real e análises de grandes volumes de dados. Combinado com Machine Learning, Elasticsearch transforma a maneira como as organizações analisam seus dados e identificam tendências e anomalias.
 
 #### Funcionalidades do Elastic Machine Learning
+
+![image](https://github.com/tornis/elastic-machine-learning/assets/1698811/ec6f4ae6-6cb0-46eb-bcc6-f81546ad3761)
+
 
 O Elastic Machine Learning oferece várias funcionalidades projetadas para facilitar a detecção de anomalias, a análise preditiva e a automação de insights em grandes datasets. Algumas das principais funcionalidades incluem:
 
