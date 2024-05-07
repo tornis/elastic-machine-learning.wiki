@@ -78,7 +78,7 @@ sudo systemctl enable elasticsearch.service
 #### Passo 6: Verificar a Instalação
 Para verificar se o Elasticsearch está operando corretamente:
 ```bash
-curl -X GET -u elastic "https://localhost:9200/"
+curl -X GET -k -u elastic "https://localhost:9200/"
 ```
 Você deve ver uma resposta do servidor indicando que o Elasticsearch está ativo e operando corretamente.
 
